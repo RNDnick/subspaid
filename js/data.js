@@ -121,7 +121,7 @@ export function seedData() {
   ];
 
   const settings = {
-    organiserName: "Nick Williams",
+    organiserName: "Sam Hartley",
     theme: "system",
     reminderTemplate: "Hi {name}, just a friendly reminder — your {group} subs of £{amount} are due. Thanks! 🙂",
   };
